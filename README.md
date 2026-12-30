@@ -8,7 +8,15 @@
 
 ## 🍫 Projeto final: fábrica de chocolate
 
-Encerramos a disciplina construindo uma fábrica de chocolate, aplicando na prática o que aprendemos sobre Internet das Coisas.
+Encerramos a disciplina com uma **maquete de fábrica de chocolate e mercado**, feita com palitos de picolé e automatizada com Arduino, jumpers e código.
+
+| Automação | Como funciona |
+|---|---|
+| 🚗 Porteira | Sensores levantam a porteira para os carros entrarem |
+| 🏷️ Porta com tag | Abre com a aproximação de uma tag |
+| 🔘 Porta com botão | Abre ao apertar o botão e fecha depois de alguns segundos |
+| 🥣 Batedeira | Mexe o chocolate |
+| 📦 Esteiras | Duas esteiras na linha da fábrica |
 
 ## 🔌 O que pratiquei
 
